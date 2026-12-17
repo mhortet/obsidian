@@ -16,24 +16,25 @@ Programación de bombillas y botón
 # Iluminación inteligente del salón
 
 **Fecha:** 13/12/2026  
-**Estado:** Operativo en HA y con mando Zigbee. Control por voz pendiente de revisar.
+**Sistema:** Home Assistant + Zigbee2MQTT  
+**Estado:** Operativo. Pendiente ajustar iluminación nocturna y control por voz.
 
 ## 1. Bombillas y grupo Zigbee
 
-- 2 bombillas Lidl LIVARNO LUX E27, regulables en intensidad, temperatura de blanco y color RGB.
+- 2 bombillas Lidl LIVARNO LUX E27 RGB+CCT.
     
 - Vinculadas a Zigbee2MQTT mediante tres ciclos de apagado/encendido.
     
-- Grupo creado en Zigbee2MQTT: `Luces Salón`.
+- Grupo Zigbee: `Luces Salón`.
     
-- Entidad en Home Assistant: `light.luces_salon`.
+- Entidad Home Assistant: `light.luces_salon`.
     
-- Ambas bombillas funcionan conjuntamente.
+- Control conjunto de encendido, intensidad, temperatura de blanco y color.
     
 
 ## 2. Escenas Zigbee
 
-Tres escenas creadas en Zigbee2MQTT:
+Escenas creadas en Zigbee2MQTT:
 
 - Luces Salón Luz Blanca.
     
@@ -42,72 +43,142 @@ Tres escenas creadas en Zigbee2MQTT:
 - Luces Salón Luz Roja.
     
 
-**Procedimiento para crear escenas:**
+**Procedimiento para guardar escenas:**
 
-1. Encender el grupo desde HA.
+1. Encender el grupo desde Home Assistant.
     
 2. Ajustar color e intensidad mediante el selector visual.
     
 3. Guardar la escena en Zigbee2MQTT con estado `ON`.
     
 
-**Incidencia resuelta:** las primeras escenas se crearon con las bombillas apagadas y guardaban `OFF`, por lo que al activarlas apagaban las luces.
+**Incidencia resuelta:** las primeras escenas se guardaron con las bombillas apagadas. Al activarlas, apagaban las luces porque contenían el estado `OFF`.
 
 ## 3. Mando IKEA RODRET E2201
 
-- Modelo: E2201, dos botones.
+- Mando Zigbee de dos botones.
     
-- Firmware: 1.0.57.
+- Firmware registrado: 1.0.57.
     
 - Integrado mediante Zigbee2MQTT.
     
 - Binding directo no configurado: selector de destino deshabilitado.
     
-- Control realizado mediante automatización MQTT de Home Assistant.
+- Control mediante automatización MQTT de Home Assistant.
     
 
 **Topic de acciones:**
 
 `zigbee2mqtt/Mando 2 botones/action`
 
-|Acción|Función|
+|Acción MQTT|Función|
 |---|---|
-|`on`|Encender grupo|
-|`off`|Apagar grupo|
-|`brightness_move_up`|Aumentar intensidad|
-|`brightness_move_down`|Disminuir intensidad|
-|`brightness_stop`|Detener regulación|
+|`on`|Pulsación corta superior|
+|`off`|Pulsación corta inferior|
+|`brightness_move_up`|Mantener superior|
+|`brightness_move_down`|Mantener inferior|
+|`brightness_stop`|Soltar botón|
 
-Velocidad de regulación: **83 niveles/segundo**, tomada del valor `action_rate` comunicado por el mando.
+Velocidad de regulación: **83 niveles/segundo**, valor tomado de `action_rate` del propio mando.
 
-**Importante:** el topic del grupo lleva tilde:
+## 4. Automatización definitiva
+
+**Nombre:** `Mando IKEA - Luces Salón`
+
+**Entidad:** `light.luces_salon`
+
+|Pulsación|Resultado|
+|---|---|
+|Superior simple|Encender|
+|Inferior simple|Apagar|
+|Superior doble|Blanco neutro, 4000 K, 100 %|
+|Inferior doble|Blanco cálido, 2700 K, 15 %|
+|Superior mantenida|Aumentar intensidad|
+|Inferior mantenida|Disminuir intensidad|
+|Soltar botón|Detener regulación|
+
+Las dobles pulsaciones aplican directamente los parámetros de iluminación desde Home Assistant; no recuperan las escenas guardadas en Zigbee2MQTT.
+
+**Detección de doble pulsación:**
+
+- Ventana de detección: 400 ms.
+    
+- Se utiliza `wait_for_trigger` para esperar una segunda pulsación idéntica.
+    
+- Modo de automatización: `single`.
+    
+- Configuración: `max_exceeded: silent`.
+    
+
+**Comandos MQTT de regulación:**
+
+Topic:
 
 `zigbee2mqtt/Luces Salón/set`
 
-El uso de `Luces Salon` sin tilde provocó que la regulación no funcionase.
+Subir intensidad:
 
-## 4. Automatización Home Assistant
+`{"brightness_move_onoff":83}`
 
-Nombre: `Mando IKEA - Luces Salón`
+Bajar intensidad:
 
-Controla encendido y apagado mediante servicios `light.turn_on` y `light.turn_off`.
+`{"brightness_move_onoff":-83}`
 
-La regulación utiliza comandos MQTT enviados al grupo Zigbee.
+Detener regulación:
 
-Comandos utilizados:
+`{"brightness_move":"stop"}`
 
-- Subir: `{"brightness_move_onoff":83}`
+## 5. Incidencias y soluciones
+
+### Error 1. Regulación sin respuesta
+
+**Síntoma:** encendido y apagado correctos, pero la regulación no funcionaba.
+
+**Causa:** diferencia entre el nombre real del grupo y el topic MQTT utilizado.
+
+- Incorrecto: `zigbee2mqtt/Luces Salon/set`
     
-- Bajar: `{"brightness_move_onoff":-83}`
-    
-- Detener: `{"brightness_move":"stop"}`
+- Correcto: `zigbee2mqtt/Luces Salón/set`
     
 
-**Pruebas realizadas:** encendido, apagado y regulación de intensidad funcionando.
+**Solución:** corregir la tilde en las tres órdenes MQTT.
 
-El mando estaba anteriormente asociado a la bombilla del despacho. Las automatizaciones antiguas deben permanecer desactivadas para evitar interferencias.
+**Resultado:** regulación de subida y bajada comprobada satisfactoriamente.
 
-## 5. Google Home
+### Error 2. Doble pulsación apagaba las bombillas
+
+**Síntoma:** al pulsar dos veces el botón inferior, las bombillas bajaban al 15 % y posteriormente se apagaban.
+
+**Causa:** automatización configurada con `mode: parallel`.
+
+Cada pulsación iniciaba una ejecución independiente. La primera detectaba la doble pulsación y aplicaba la luz tenue, pero la segunda ejecución terminaba interpretándose como una pulsación simple y apagaba las bombillas.
+
+**Solución aplicada:**
+
+- Sustituir `mode: parallel` por `mode: single`.
+    
+- Mantener la espera de 400 ms mediante `wait_for_trigger`.
+    
+- Ignorar nuevos disparos mientras se procesa la pulsación inicial.
+    
+- Utilizar `max_exceeded: silent` para evitar avisos innecesarios.
+    
+
+**Resultado:** funcionamiento correcto confirmado por prueba real. La doble pulsación inferior activa la iluminación tenue y la mantiene encendida.
+
+**Observación técnica:** el modo `single` puede ignorar acciones recibidas durante la ventana de espera, por lo que existen limitaciones si se combinan pulsaciones muy rápidas con regulación mantenida.
+
+### Error 3. Escenas Zigbee apagaban las bombillas
+
+**Causa:** escenas creadas con estado `OFF`.
+
+**Solución:** configurar previamente las bombillas encendidas desde HA y guardar las escenas con estado `ON`.
+
+### Observación sobre el binding
+
+No se consiguió configurar vinculación directa Zigbee desde la interfaz del mando. Se optó por automatización MQTT, que permite distinguir pulsaciones simples, dobles y mantenidas.
+
+## 6. Google Home
 
 - Suscripción Home Assistant Link activa.
     
@@ -115,21 +186,32 @@ El mando estaba anteriormente asociado a la bombilla del despacho. Las automatiz
     
 - Grupo y tres escenas expuestos a Google.
     
-- Grupo visible y controlable manualmente desde Google Home.
+- Control manual desde Google Home comprobado.
     
-- Control por voz pendiente de verificar.
+- Control por voz pendiente de revisar.
     
-- Teléfono Google Pixel 10 con Gemini como asistente.
+- Teléfono Pixel 10 con Gemini.
     
-- Altavoz inteligente Google disponible en el salón; modelo pendiente de identificar.
+- Altavoz inteligente Google en el salón; modelo pendiente de identificar.
     
 
-## 6. Pendientes
+## 7. Tareas pendientes
 
+- Comprobar esta noche si el 15 % proporciona una iluminación tenue adecuada.
+    
+- Ajustar intensidad o temperatura de color si es necesario.
+    
 - Revisar y limpiar las entidades expuestas a Google Home.
     
-- Configurar y comprobar el control por voz mediante Gemini y el altavoz.
+- Configurar el control por voz desde Gemini y el altavoz inteligente.
     
-- Decidir si se incorporan las escenas al control del mando.
+- Adquirir un pulsador sencillo para la bombilla del despacho.
     
-- Comprar un pulsador sencillo para la bombilla del despacho.
+
+## 8. Conclusión
+
+Sistema de iluminación del salón operativo mediante dos bombillas agrupadas en Zigbee2MQTT y un mando IKEA RODRET.
+
+La automatización permite encendido, apagado, regulación continua y dos configuraciones de iluminación mediante doble pulsación.
+
+**Lección principal:** verificar siempre el topic MQTT exacto, incluidos espacios y tildes, y evitar ejecuciones paralelas cuando una automatización debe interpretar secuencias de pulsaciones.
