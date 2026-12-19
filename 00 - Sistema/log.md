@@ -204,3 +204,8 @@ Tipos recomendados: `bootstrap`, `ingest`, `query`, `lint`, `decision`, `mainten
 - Se cierra el túnel local y se confirma SFTPGo `inactive/disabled`, `cloudflared inactive/masked`, MySQL `inactive/disabled`, puertos del bloque cerrados, cero unidades fallidas y agente SSH vacío.
 - Se actualizan el documento maestro a versión 1.2, diario, manifiesto, README, estado de pausa y relevo autosuficiente.
 - `obsidian_lint.py` termina con cero errores; los 39 avisos globales y los avisos de tags son preexistentes o ajenos a este proyecto.
+
+
+## [2026-12-19] maintenance | Archivo de Qontrolmed V2 al cierre de VF01
+
+- [Qontrolmed · Evolución 2.0](../30 - Proyectos/Qontrolmed/99_Evolución 2.0/00_Indice-Qontrolmed-V2.md) reúne el balance, seguimiento, guion, referencia técnica e instrucciones del ensayo. La evaluación del 1 de diciembre se conserva. Referencia documental Git 41c1316.
