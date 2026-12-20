@@ -17,6 +17,10 @@ review_after:
 
 **19 de diciembre de 2026 · VF01 cerrada con resultado favorable en laboratorio.** El recorrido entre PC y tablet quedó verificado para Quirófanos. El ensayo aislado en Ubuntu y MySQL está pendiente. Preventivos sigue fuera del alcance de esta versión.
 
+## Mercado y estrategia comercial
+
+[Estudio del mercado español de GMAO y estrategia por módulos](2026-12-19_Mercado/Estudio-mercado-GMAO-Espana-2026-12-19.md) · 19/12/2026. Posibles socios, fuentes, contactos, piloto y alternativas para Quirófanos y Preventivos.
+
 ## Historia del proyecto
 
 | Fecha | Hito | Documento |
@@ -50,3 +54,12 @@ review_after:
 | SHA-256 del paquete | `a09b748ea0c6670e2ea1f7e4e3f08fc56e052be2d80f46de8e8b54abf93c323d` |
 
 Las notas son copias de consulta fechadas, con enlaces adaptados y menciones personales sustituidas por el rol. El repositorio conserva los originales. Los enlaces a localhost solo funcionan con el laboratorio en ejecución. Las capturas, salidas de campo, credenciales, bases y paquetes ejecutables quedan fuera de esta carpeta. No hay sincronización automática con Git.
+
+- 19/12/2026 · [Plan conjunto de cierre y puesta en servicio](file:///D:/trabajo/Proyectos/qontrolmed_V2/docs/Plan-conjunto-cierre-V2.md) · Ensayo V2 accesible. Objetivo de tres sesiones simultáneas entre LAN y remoto, pendiente de implementar. LAN autónoma y opciones de acceso externo sujetas a aceptación separada. No se autoriza el despliegue por esta nota.
+
+- 19/12/2026 · [Auditoría del servidor](file:///D:/trabajo/Proyectos/qontrolmed_V2/docs/Auditoria-servidor-V2.md) y [guion VS01](file:///D:/trabajo/Proyectos/qontrolmed_V2/docs/Guion-VS01-servidor.html) · Apto para ensayo ficticio. 40 pasos por ejecutar. Certificado MySQL hasta 03/02/2027 y web hasta 19/03/2027. Pendientes restauración independiente, mantenimiento, arranque, revisión SSH y aceptación de sede. Sin cambios en el servidor.
+
+- 19/12/2026 · [Copias y certificados V2](file:///D:/trabajo/Proyectos/qontrolmed_V2/docs/Copias-y-certificados-V2.md) · Prueba sintética local correcta. Destino independiente por decidir. Renovación MySQL propuesta para enero antes del vencimiento de febrero. Sin tareas activadas ni cambios de servidor durante VS01.
+
+
+- [Manual de servicio de certificados](../../Servidor_MM/Servidor/08_entrega_cliente/05A-MANUAL-DE-SERVICIO-CERTIFICADOS.md) · 19/12/2026 · Material de certificados preparado en local, sin desplegar. Once pruebas locales y rotación en MySQL 8.4.9 Windows correctas. Faltan Ubuntu, Nginx, alertas externas, custodia, aceptación y activación. Mantener el control manual de los certificados actuales, con prioridad para MySQL antes del 03/02/2027. VS01 sin cambios.

@@ -54,3 +54,10 @@ Una restauración no se realizará directamente sobre producción como primera p
 | ID | Inicio | Prioridad | Síntoma | Alcance | Responsable | Estado | Cierre |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |  |
+
+
+## Certificados · Anexo 05A · 19/12/2026
+
+[Manual de servicio de certificados](05A-MANUAL-DE-SERVICIO-CERTIFICADOS.md) · [PDF para imprimir](05A-MANUAL-DE-SERVICIO-CERTIFICADOS.pdf)
+
+Si falla el navegador, comprobar nombre, reloj y confianza web. Si abre la pantalla pero falla el acceso, verificar también TLS de MySQL. Antes de repetir un cierre o importación, comprobar si se registró. No desactivar validación ni sustituir certificados por otros sin procedencia comprobada.

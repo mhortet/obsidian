@@ -558,3 +558,14 @@ Actualizar siempre este archivo con la nueva información, sin generar otra guí
 | 2026-11-05 | Piloto TLS/funcional, ID manuales, restauración completa ficticia, revisión de código y plan previo al traslado |
 | 2026-11-06 | Instalación y aceptación doméstica SFTPGo/restic con datos ficticios; Cloudflare inerte y cierre seguro |
 | 2026-11-12 | Incidente de gráfica y red; retirada de NVIDIA, auditoría y aceptación de consola VGA/DisplayPort con `nomodeset` reversible |
+
+
+## Actualización TLS de V2 · 19/12/2026
+
+19/12/2026 · Material de certificados preparado en local, sin desplegar. Once pruebas locales y rotación en MySQL 8.4.9 Windows correctas. Faltan Ubuntu, Nginx, alertas externas, custodia, aceptación y activación. Mantener el control manual de los certificados actuales, con prioridad para MySQL antes del 03/02/2027. VS01 sin cambios.
+
+[Manual de servicio](08_entrega_cliente/05A-MANUAL-DE-SERVICIO-CERTIFICADOS.md) · [Procedimiento técnico](03_operacion_y_runbooks/PKI-QONTROLMED-V2-2026-12-19.md)
+
+SHA-256 del paquete local QM2-PKI-ensayo-r1.zip
+
+0b4ac9ae65bd4f7e4b7fb0bae01e85b3669b8037724925a4f3d7a549a276c58b

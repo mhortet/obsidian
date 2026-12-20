@@ -54,3 +54,10 @@ Una copia almacenada en el mismo servidor o disco no es suficiente. La aceptaci�
 | Fecha | Revisión | Resultado | Evidencia | Responsable | Acción pendiente |
 | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |
+
+
+## Certificados · Anexo 05A · 19/12/2026
+
+[Manual de servicio de certificados](05A-MANUAL-DE-SERVICIO-CERTIFICADOS.md) · [PDF para imprimir](05A-MANUAL-DE-SERVICIO-CERTIFICADOS.pdf)
+
+Hasta validar la renovación automática, el titular y su sustituto deben revisar manualmente el inventario y los avisos. Primer vencimiento del ensayo el 03/02/2027. Preparar intervención en enero. No incluir claves en las fichas. Para la aceptación comprobar renovación de ambos servicios, reversión, aviso externo y detección de ausencia del control.

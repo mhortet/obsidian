@@ -47,3 +47,10 @@ No se incluirán contraseñas ni secretos en esta tabla.
 - Altas, bajas y cambios: `04-MANUAL-DE-ADMINISTRACION-DE-USUARIOS.md`.
 - Revisiones y copias: `05-MANTENIMIENTO-Y-COPIAS.md`.
 - Problemas y recuperación: `06-INCIDENCIAS-Y-RECUPERACION.md`.
+
+
+## Certificados · Anexo 05A · 19/12/2026
+
+[Manual de servicio de certificados](05A-MANUAL-DE-SERVICIO-CERTIFICADOS.md) · [PDF para imprimir](05A-MANUAL-DE-SERVICIO-CERTIFICADOS.pdf)
+
+Si aparece un aviso de certificado, detener la operación y consultar al responsable técnico. No aceptar excepciones.

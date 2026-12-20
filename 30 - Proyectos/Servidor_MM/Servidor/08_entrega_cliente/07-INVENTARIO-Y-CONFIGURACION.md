@@ -60,3 +60,16 @@ Este documento contendrá la configuración observada y aceptada en la entrega, 
 | Certificado/CA MySQL | PENDIENTE DE SEDE | PENDIENTE | PENDIENTE |
 | Identidades Cloudflare | PENDIENTE | PENDIENTE | PENDIENTE |
 | Revisión de accesos | PENDIENTE | PENDIENTE | PENDIENTE |
+
+
+## Certificados · Anexo 05A · 19/12/2026
+
+[Manual de servicio de certificados](05A-MANUAL-DE-SERVICIO-CERTIFICADOS.md) · [PDF para imprimir](05A-MANUAL-DE-SERVICIO-CERTIFICADOS.pdf)
+
+Vigencia del ensayo verificada el 19/12/2026. Estos valores no completan las identidades de sede. Registrar allí emisor, identidad, responsable y sustituto al instalar.
+
+| Elemento de ensayo | Vence en Madrid | Situación |
+|---|---|---|
+| MySQL | 03/02/2027 11:43 | Priorizar en enero |
+| HTTPS interno | 19/03/2027 21:12 | Planificar cambio de confianza |
+| Autoridad MySQL | 05/11/2027 11:43 | Relevo supervisado |

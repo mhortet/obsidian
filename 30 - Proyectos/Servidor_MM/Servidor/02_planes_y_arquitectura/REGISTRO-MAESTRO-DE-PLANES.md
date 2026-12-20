@@ -48,3 +48,7 @@ El siguiente plan será el **plan de implantación en sede**. Todavía no existe
 8. Documentación, formación, acta y reversión de cada bloque.
 
 Hasta su aprobación no se activarán servicios ni se crearán recursos reales de sede.
+
+## Plan transversal V2
+
+19/12/2026 · [Plan conjunto de cierre y puesta en servicio](file:///D:/trabajo/Proyectos/qontrolmed_V2/docs/Plan-conjunto-cierre-V2.md) · Ensayo V2 accesible. Objetivo de tres sesiones simultáneas entre LAN y remoto, pendiente de implementar. LAN autónoma y opciones de acceso externo sujetas a aceptación separada. No se autoriza el despliegue por esta nota.

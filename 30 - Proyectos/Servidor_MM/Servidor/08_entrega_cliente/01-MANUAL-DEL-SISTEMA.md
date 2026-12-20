@@ -54,3 +54,10 @@ La tabla definitiva se completará después de la implantación en sede.
 - El ensayo local de copia no constituye una copia independiente ni una política 3-2-1.
 - Los responsables, contactos, RPO y RTO deben ser aceptados por el cliente.
 - No se considerará completada la entrega hasta firmar el acta y sus excepciones.
+
+
+## Certificados · Anexo 05A · 19/12/2026
+
+[Manual de servicio de certificados](05A-MANUAL-DE-SERVICIO-CERTIFICADOS.md) · [PDF para imprimir](05A-MANUAL-DE-SERVICIO-CERTIFICADOS.pdf)
+
+El navegador comprueba la identidad web. V2 comprueba por separado la de MySQL. Un fallo de MySQL puede impedir el acceso aunque se abra la página. La automatización está pendiente de validación y activación.

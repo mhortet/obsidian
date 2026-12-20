@@ -84,3 +84,12 @@ Este es el mapa de entrada de la boveda. No sustituye a las carpetas historicas;
 3. Crear conceptos y sintesis cuando haya aprendizaje transversal.
 4. Aplicar trazabilidad reforzada en `40 - Hospital/` y proyectos sanitarios.
 5. Migrar notas antiguas solo cuando se consulten o se reutilicen.
+
+- [Plan conjunto de cierre y puesta en servicio](file:///D:/trabajo/Proyectos/qontrolmed_V2/docs/Plan-conjunto-cierre-V2.md) · Servidor_MM y Qontrolmed V2.
+
+- [Auditoría del servidor](file:///D:/trabajo/Proyectos/qontrolmed_V2/docs/Auditoria-servidor-V2.md) y [guion VS01](file:///D:/trabajo/Proyectos/qontrolmed_V2/docs/Guion-VS01-servidor.html) · Servidor_MM y Qontrolmed V2.
+
+- [Copias y certificados V2](file:///D:/trabajo/Proyectos/qontrolmed_V2/docs/Copias-y-certificados-V2.md) · Servidor_MM y Qontrolmed V2.
+
+
+- [Manual de servicio de certificados](../30 - Proyectos/Servidor_MM/Servidor/08_entrega_cliente/05A-MANUAL-DE-SERVICIO-CERTIFICADOS.md) · 19/12/2026 · Material de certificados preparado en local, sin desplegar. Once pruebas locales y rotación en MySQL 8.4.9 Windows correctas. Faltan Ubuntu, Nginx, alertas externas, custodia, aceptación y activación. Mantener el control manual de los certificados actuales, con prioridad para MySQL antes del 03/02/2027. VS01 sin cambios.

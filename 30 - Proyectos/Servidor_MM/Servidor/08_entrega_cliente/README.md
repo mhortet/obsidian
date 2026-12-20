@@ -37,3 +37,10 @@ No deben sustituirse los campos marcados como `PENDIENTE DE SEDE` por valores su
 La versión entregada deberá quedar identificada en el acta, exportada a un formato de solo lectura y conservada sin modificaciones. Las actualizaciones posteriores producirán una nueva versión y un breve registro de cambios.
 
 Esta carpeta no debe contener contraseñas, claves privadas, códigos TOTP, tokens, archivos `.env`, datos de pacientes ni información clínica.
+
+
+## Certificados · Anexo 05A · 19/12/2026
+
+[Manual de servicio de certificados](05A-MANUAL-DE-SERVICIO-CERTIFICADOS.md) · [PDF para imprimir](05A-MANUAL-DE-SERVICIO-CERTIFICADOS.pdf)
+
+Consultar junto al capítulo 05. Anexo de mantenimiento y ficha de intervención.

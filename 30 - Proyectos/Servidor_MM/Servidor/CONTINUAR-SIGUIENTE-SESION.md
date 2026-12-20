@@ -255,3 +255,18 @@ Preparar localmente propuestas y parámetros reversibles es válido. Crear recur
 ## Documento maestro
 
 Actualizar siempre `DOCUMENTACION-SERVIDOR-UBUNTU.md`; no crear otra guía maestra paralela. La puesta en producción y la aceptación del cliente siguen pendientes.
+
+## 19/12/2026 · Ensayo web V2 en srv-mm-01
+
+Servicio qm2-ensayo y Nginx activos y habilitados, acceso HTTPS desde el PC de ensayo. Sin cambios en el piloto. No usar datos reales. Consultar D:\trabajo\Proyectos\qontrolmed_V2\docs\Ensayo-web-V2.md antes de intervenir. Certificado de ensayo con vencimiento 19/03/2027.
+
+19/12/2026 · [Plan conjunto de cierre y puesta en servicio](file:///D:/trabajo/Proyectos/qontrolmed_V2/docs/Plan-conjunto-cierre-V2.md) · Ensayo V2 accesible. Objetivo de tres sesiones simultáneas entre LAN y remoto, pendiente de implementar. LAN autónoma y opciones de acceso externo sujetas a aceptación separada. No se autoriza el despliegue por esta nota.
+
+19/12/2026 · [Auditoría del servidor](file:///D:/trabajo/Proyectos/qontrolmed_V2/docs/Auditoria-servidor-V2.md) y [guion VS01](file:///D:/trabajo/Proyectos/qontrolmed_V2/docs/Guion-VS01-servidor.html) · Apto para ensayo ficticio. 40 pasos por ejecutar. Certificado MySQL hasta 03/02/2027 y web hasta 19/03/2027. Pendientes restauración independiente, mantenimiento, arranque, revisión SSH y aceptación de sede. Sin cambios en el servidor.
+
+19/12/2026 · [Copias y certificados V2](file:///D:/trabajo/Proyectos/qontrolmed_V2/docs/Copias-y-certificados-V2.md) · Prueba sintética local correcta. Destino independiente por decidir. Renovación MySQL propuesta para enero antes del vencimiento de febrero. Sin tareas activadas ni cambios de servidor durante VS01.
+
+
+19/12/2026 · Material de certificados preparado en local, sin desplegar. Once pruebas locales y rotación en MySQL 8.4.9 Windows correctas. Faltan Ubuntu, Nginx, alertas externas, custodia, aceptación y activación. Mantener el control manual de los certificados actuales, con prioridad para MySQL antes del 03/02/2027. VS01 sin cambios.
+
+[Manual de servicio](08_entrega_cliente/05A-MANUAL-DE-SERVICIO-CERTIFICADOS.md) · [Procedimiento técnico](03_operacion_y_runbooks/PKI-QONTROLMED-V2-2026-12-19.md)
