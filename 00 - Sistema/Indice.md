@@ -3,7 +3,7 @@ title: "Indice operativo"
 type: register
 status: active
 created: 2026-06-27
-updated: 2026-12-19
+updated: 2026-12-20
 sources: []
 tags: [sistema, gobierno]
 review_after: 2026-09-27
@@ -72,6 +72,8 @@ Este es el mapa de entrada de la boveda. No sustituye a las carpetas historicas;
 - [raw](../raw/README.md): fuentes crudas y capturas originales.
 
 ## Proyectos vivos
+
+- [Qontrolmed V2 · Cierre VS01](../30 - Proyectos/Qontrolmed/99_Evolución 2.0/2026-12-20_VS01/VS01-balance-2026-12-20.md) · 20/12/2026. Ensayo de servidor cerrado con reservas. Pendiente identificación del centro en las plantillas.
 
 - [Qontrolmed · Evolución 2.0](../30 - Proyectos/Qontrolmed/99_Evolución 2.0/00_Indice-Qontrolmed-V2.md) · Evolución web, verificación de Quirófanos y ensayo de servidor.
 - [Aprendizaje de programacion con Fortnite](../30 - Proyectos/Aprendizaje programacion con Fortnite/README.md): apunte para retomar en septiembre de 2026 como posible puerta de entrada familiar a la programacion mediante Fortnite Creative, UEFN y Verse.

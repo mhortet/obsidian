@@ -3,7 +3,7 @@ title: "Log"
 type: register
 status: active
 created: 2026-06-27
-updated: 2026-07-01
+updated: 2026-12-20
 sources: []
 tags: [sistema]
 review_after:
@@ -231,3 +231,11 @@ Tipos recomendados: `bootstrap`, `ingest`, `query`, `lint`, `decision`, `mainten
 ## [2026-12-19] maintenance | Certificados de V2
 
 - [Manual de servicio de certificados](../30 - Proyectos/Servidor_MM/Servidor/08_entrega_cliente/05A-MANUAL-DE-SERVICIO-CERTIFICADOS.md) · 19/12/2026 · Material de certificados preparado en local, sin desplegar. Once pruebas locales y rotación en MySQL 8.4.9 Windows correctas. Faltan Ubuntu, Nginx, alertas externas, custodia, aceptación y activación. Mantener el control manual de los certificados actuales, con prioridad para MySQL antes del 03/02/2027. VS01 sin cambios.
+
+## [2026-12-20] maintenance | Qontrolmed V2 · Cierre de VS01
+
+- [Balance de VS01](../30 - Proyectos/Qontrolmed/99_Evolución 2.0/2026-12-20_VS01/VS01-balance-2026-12-20.md). Se archivaron seguimiento, incidencias, decisiones, pendientes y referencias técnicas. Se verificó la recarga de 82 campos. Quedan cinco comprobaciones pendientes y un fallo en Q02QF. Impresión en papel confirmada sin recortes. Git local `b7ba9e3c653bd296df5fce18b8ce97c3420bea9c`. Evidencias y copias restringidas fuera de la bóveda.
+
+## [2026-12-20] maintenance | Qontrolmed V2 · Próxima revisión
+
+- [Pendientes de Qontrolmed V2](../30 - Proyectos/Qontrolmed/99_Evolución 2.0/00_Indice-Qontrolmed-V2.md). Auditoría completa con filtros y CSV, gráfica de evolución por sala en Q03QF y plantilla de referencia pendiente de recibir. Sin cambios en la aplicación.

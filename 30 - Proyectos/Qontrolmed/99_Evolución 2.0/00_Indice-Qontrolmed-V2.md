@@ -3,19 +3,32 @@ title: Qontrolmed · Evolución 2.0
 type: project
 status: active
 created: 2026-12-19
-updated: 2026-12-19
+updated: 2026-12-20
 sources: []
 tags:
   - qontrolmed
-  - desarrollo
-  - produccion
+  - programacion
   - documentacion
 review_after:
 ---
 
 # Qontrolmed · Evolución 2.0
 
-**19 de diciembre de 2026 · VF01 cerrada con resultado favorable en laboratorio.** El recorrido entre PC y tablet quedó verificado para Quirófanos. El ensayo aislado en Ubuntu y MySQL está pendiente. Preventivos sigue fuera del alcance de esta versión.
+## 20/12/2026 · VS01 cerrada con reservas
+
+[Balance del ensayo](2026-12-20_VS01/VS01-balance-2026-12-20.md) · [40 pasos](2026-12-20_VS01/VS01-seguimiento.md) · [Incidencias y decisiones](2026-12-20_VS01/VS01-incidencias.md) · [Pendientes](2026-12-20_VS01/VS01-pendientes.md) · [Referencia técnica y SHA-256](2026-12-20_VS01/VS01-referencia.md)
+
+34 correctos, 5 pendientes, 1 fallo y 0 bloqueados. Se confirmó la impresión sin recortes y el aviso de cierre pendiente de VF01. Queda abierta VS01-01 por identificación de centro y CECO en Q02QF. VS01-02 a VS01-04 resueltas en ensayo. Producción y recuperación integral pendientes.
+
+Git local de desarrollo `cb3d8af` y cierre documental `b7ba9e3c653bd296df5fce18b8ce97c3420bea9c`. Los originales y el progreso recargable se conservan en el proyecto. El archivo de esta fase contiene solo documentación.
+
+## Pendientes de la próxima revisión · 20/12/2026
+
+- **Auditoría completa.** Ampliar el registro a accesos correctos, intentos fallidos, consultas, errores y demás eventos relevantes. Permitir seleccionar tipos de evento y filtrar por fecha o intervalo. Exportar a CSV el resultado filtrado. Revisar qué operaciones se registran hoy y qué falta, evitando guardar credenciales o contenido sensible en el registro.
+- **Gráfica de evolución en el libro Q03QF.** Mostrar la evolución temporal de las mediciones de cada quirófano. Partir de tensión inicial, tensión final y resistencia de disparo. Decidir durante la revisión qué otras medidas numéricas aportan valor y cómo representar unidades distintas y meses sin datos.
+- **Referencia para Q02QF.** El diseño original partía de un único hospital. El responsable solicitará una plantilla actual de quirófano de Maint Medical. Cuando esté disponible, revisar la identificación de centro, CECO y sala en cada hoja antes de decidir la nueva cabecera.
+
+Estas propuestas quedan pendientes de diseño e implementación. Se conserva el cierre histórico de VS01.
 
 ## Mercado y estrategia comercial
 
@@ -23,20 +36,23 @@ review_after:
 
 ## Historia del proyecto
 
+**19 de diciembre de 2026 · VF01 cerrada con resultado favorable en laboratorio.** El recorrido entre PC y tablet quedó verificado para Quirófanos. En esa fecha quedaba pendiente el ensayo aislado en Ubuntu y MySQL. Preventivos sigue fuera del alcance de esta versión.
+
 | Fecha | Hito | Documento |
 |---|---|---|
 | 01/12/2026 | Evaluación del paso de escritorio a web | [Alternativas y propuesta inicial](EVALUACION-EVOLUCION-QONTROLMED-HACIA-WEB-2026-12-01.md) |
 | 18/12/2026 | Laboratorio de Gestión y Quirófanos, base Git `4fcfce3` | [Referencia técnica al cierre](2026-12-19_VF01/Qontrolmed-V2-referencia.md) |
 | 19/12/2026 | Cierre funcional de VF01, etiqueta `vf01` | [Balance y decisiones](2026-12-19_VF01/docs/VF01-balance-2026-12-19.md) |
 | 19/12/2026 | Preparación del paquete de ensayo | [Plan y condiciones para avanzar](2026-12-19_VF01/docs/Plan-produccion-V2.md) |
+| 20/12/2026 | Cierre del ensayo de servidor VS01 | [Balance y alcance](2026-12-20_VS01/VS01-balance-2026-12-20.md) |
 
-## Consulta rápida
+## Consulta rápida de VF01
 
 - **Qué se probó.** El [seguimiento de VF01](2026-12-19_VF01/VF01-seguimiento.md) recoge el trabajo en varias jornadas, conflictos, cierres, auditoría y casos negativos. Se trabajó con cuatro salas. El guion inicial de 45 pasos se conserva como referencia.
 - **Cómo repetir las comprobaciones.** [Guion en PDF](2026-12-19_VF01/docs/Guion-verificacion-quirofanos.pdf) y [versión interactiva](2026-12-19_VF01/docs/Guion-verificacion-quirofanos.html). Abrir el HTML en el navegador y mantener la carpeta de recursos junto a la de documentos.
 - **Cómo preparar el ensayo.** [Instrucciones incluidas en el ZIP](2026-12-19_VF01/docs/Ensayo-a365d5d2.md) y [dependencias del laboratorio](2026-12-19_VF01/requirements.txt). El plan de producción recoge responsables, condiciones de parada y recuperación. El servidor no se modificó durante VF01.
 
-## Pendientes al cierre
+## Pendientes al cierre de VF01 · Histórico
 
 - Comprobar visualmente el aviso al guardar desde una pestaña abierta antes del cierre. La protección se verificó.
 - Revisar la entrada directa al editor, la vuelta al menú en Android, el CECO preferente, la validación de mediciones y la resolución de incidencias en el libro.

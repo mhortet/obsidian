@@ -14,5 +14,5 @@ Relacionado:
 Servidor srv-mm-01
 Servicio: MySQL 
 Usuario: qontrolmed_admin
-Finalidad: Administrador base de datos mediante workbench y tunes SSH
+Finalidad: Administrador base de datos mediante workbench y tunel SSH
 .IUWgQal,}%9Zv}Y&v;& 
