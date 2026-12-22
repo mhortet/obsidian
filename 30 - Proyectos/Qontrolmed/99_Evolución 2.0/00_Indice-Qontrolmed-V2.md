@@ -3,7 +3,7 @@ title: Qontrolmed · Evolución 2.0
 type: project
 status: active
 created: 2026-12-19
-updated: 2026-12-20
+updated: 2026-12-21
 sources: []
 tags:
   - qontrolmed
@@ -14,21 +14,34 @@ review_after:
 
 # Qontrolmed · Evolución 2.0
 
-## 20/12/2026 · VS01 cerrada con reservas
+## 20/12/2026 · Servidor de Maint Medical
+
+- [S04 · Validado en LAN](2026-12-21_S04/S04-intercambio-MaintMedical.md) · [S07 · Mantenimiento](2026-12-21_S07/S07-mantenimiento.md) · 21/12/2026. SFTPGo 2.8.0 operativo. MySQL caduca el 03/02/2027. S07-02 · 21/12/2026 · Copia cifrada de 14 bases conservada en servidor y PC. Restauración aislada verificada con 121 tablas y 2275 filas. Pausa sin borrar ni actualizar. Pendientes cuentas y configuración del motor antes de intervenir. Git 43ddd72.
+- [S03 · Tres sesiones en LAN](2026-12-21_S03/S03-balance-2026-12-21.md) · [S02 · Copias de Qontrolmed](2026-12-21_S02/S02-balance-2026-12-21.md) · 21/12/2026. Cupo activo. Copia diaria activa. Descarga y restauración en Ubuntu y Windows verificadas.
+[S01 · Mantenimiento de Ubuntu](2026-12-20_S01/S01-balance-2026-12-20.md) · 38 paquetes actualizados y arranque de servicios verificado tras intervención en consola. Pendiente definir recuperación tras cortes con Maint.
+
+## 20/12/2026 · VS01 cerrada
 
 [Balance del ensayo](2026-12-20_VS01/VS01-balance-2026-12-20.md) · [40 pasos](2026-12-20_VS01/VS01-seguimiento.md) · [Incidencias y decisiones](2026-12-20_VS01/VS01-incidencias.md) · [Pendientes](2026-12-20_VS01/VS01-pendientes.md) · [Referencia técnica y SHA-256](2026-12-20_VS01/VS01-referencia.md)
 
-34 correctos, 5 pendientes, 1 fallo y 0 bloqueados. Se confirmó la impresión sin recortes y el aviso de cierre pendiente de VF01. Queda abierta VS01-01 por identificación de centro y CECO en Q02QF. VS01-02 a VS01-04 resueltas en ensayo. Producción y recuperación integral pendientes.
+39 correctos, 1 aplazado a Android, 0 fallos y 0 bloqueados. Las cuatro incidencias se resolvieron en ensayo. Maxi confirmó las tres modalidades desde la web y la impresión sin recortes. Producción y recuperación integral pendientes.
+[Servidor Maint Medical](2026-12-20_VS01/VS01-servidor-Maint.md) · Próxima fase. Paso 24 reservado para Android. Git `e29b703`.
+
+[Cierre de VS01-01](2026-12-20_VS01/VS01-paso15-repeticion.md) · Git documental `0dbd43a7152261fc0b2f3689bdf04e30b41a4d41`.
 
 Git local de desarrollo `cb3d8af` y cierre documental `b7ba9e3c653bd296df5fce18b8ce97c3420bea9c`. Los originales y el progreso recargable se conservan en el proyecto. El archivo de esta fase contiene solo documentación.
 
+[Q03QF · Libro por CECO](2026-12-20_VS01/VS01-Q03QF-cierre.md) · 20/12/2026. Cierre en ensayo. Maxi verificó las dos opciones de ubicación desde la web y confirmó la impresión sin recortes.
+
 ## Pendientes de la próxima revisión · 20/12/2026
+
+- [Conservar el CECO histórico al crear cada informe](2026-12-20_VS01/VS01-pendientes.md#Mejoras de versión). Mejora futura para preservar la identificación al reasignar una sala o renombrar un hospital.
 
 - **Auditoría completa.** Ampliar el registro a accesos correctos, intentos fallidos, consultas, errores y demás eventos relevantes. Permitir seleccionar tipos de evento y filtrar por fecha o intervalo. Exportar a CSV el resultado filtrado. Revisar qué operaciones se registran hoy y qué falta, evitando guardar credenciales o contenido sensible en el registro.
 - **Gráfica de evolución en el libro Q03QF.** Mostrar la evolución temporal de las mediciones de cada quirófano. Partir de tensión inicial, tensión final y resistencia de disparo. Decidir durante la revisión qué otras medidas numéricas aportan valor y cómo representar unidades distintas y meses sin datos.
-- **Referencia para Q02QF.** El diseño original partía de un único hospital. El responsable solicitará una plantilla actual de quirófano de Maint Medical. Cuando esté disponible, revisar la identificación de centro, CECO y sala en cada hoja antes de decidir la nueva cabecera.
+- **Q02QF.** Cabecera aprobada y verificada. Si llega una plantilla de Maint Medical, se podrá comparar como referencia futura.
 
-Estas propuestas quedan pendientes de diseño e implementación. Se conserva el cierre histórico de VS01.
+Siguen pendientes la auditoría y la gráfica de evolución. Se conserva el cierre histórico de VS01.
 
 ## Mercado y estrategia comercial
 

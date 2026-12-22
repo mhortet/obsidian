@@ -3,7 +3,7 @@ title: "Indice operativo"
 type: register
 status: active
 created: 2026-06-27
-updated: 2026-12-20
+updated: 2026-12-21
 sources: []
 tags: [sistema, gobierno]
 review_after: 2026-09-27
@@ -73,7 +73,12 @@ Este es el mapa de entrada de la boveda. No sustituye a las carpetas historicas;
 
 ## Proyectos vivos
 
-- [Qontrolmed V2 · Cierre VS01](../30 - Proyectos/Qontrolmed/99_Evolución 2.0/2026-12-20_VS01/VS01-balance-2026-12-20.md) · 20/12/2026. Ensayo de servidor cerrado con reservas. Pendiente identificación del centro en las plantillas.
+- [Qontrolmed V2 · Cierre VS01](../30 - Proyectos/Qontrolmed/99_Evolución 2.0/2026-12-20_VS01/VS01-balance-2026-12-20.md) · 20/12/2026. Ensayo VS01 cerrado. [Cierre de VS01-01](../30 - Proyectos/Qontrolmed/99_Evolución 2.0/2026-12-20_VS01/VS01-paso15-repeticion.md) · 39 correctos, 1 aplazado a Android y ningún fallo.
+- [Servidor Maint Medical](../30 - Proyectos/Qontrolmed/99_Evolución 2.0/2026-12-20_VS01/VS01-servidor-Maint.md) · Próxima fase. Paso 24 reservado para Android. Git `e29b703`.
+- [S04 · Validado en LAN](../30 - Proyectos/Qontrolmed/99_Evolución 2.0/2026-12-21_S04/S04-intercambio-MaintMedical.md) · [S07 · Mantenimiento](../30 - Proyectos/Qontrolmed/99_Evolución 2.0/2026-12-21_S07/S07-mantenimiento.md) · 21/12/2026. SFTPGo 2.8.0 operativo. MySQL caduca el 03/02/2027. S07-02 · 21/12/2026 · Copia cifrada de 14 bases conservada en servidor y PC. Restauración aislada verificada con 121 tablas y 2275 filas. Pausa sin borrar ni actualizar. Pendientes cuentas y configuración del motor antes de intervenir. Git 43ddd72.
+- [S03 · Tres sesiones en LAN](../30 - Proyectos/Qontrolmed/99_Evolución 2.0/2026-12-21_S03/S03-balance-2026-12-21.md) · [S02 · Copias de Qontrolmed](../30 - Proyectos/Qontrolmed/99_Evolución 2.0/2026-12-21_S02/S02-balance-2026-12-21.md) · 21/12/2026. Cupo activo. Copia diaria activa. Descarga y restauración en Ubuntu y Windows verificadas.
+- [S01 · Mantenimiento de Ubuntu](../30 - Proyectos/Qontrolmed/99_Evolución 2.0/2026-12-20_S01/S01-balance-2026-12-20.md) · 38 paquetes actualizados y arranque de servicios verificado tras intervención en consola. Pendiente definir recuperación tras cortes con Maint.
+- [Q03QF · Libro por CECO](../30 - Proyectos/Qontrolmed/99_Evolución 2.0/2026-12-20_VS01/VS01-Q03QF-cierre.md) · 20/12/2026. Cierre en ensayo. Maxi verificó las dos opciones de ubicación desde la web y confirmó la impresión sin recortes.
 
 - [Qontrolmed · Evolución 2.0](../30 - Proyectos/Qontrolmed/99_Evolución 2.0/00_Indice-Qontrolmed-V2.md) · Evolución web, verificación de Quirófanos y ensayo de servidor.
 - [Aprendizaje de programacion con Fortnite](../30 - Proyectos/Aprendizaje programacion con Fortnite/README.md): apunte para retomar en septiembre de 2026 como posible puerta de entrada familiar a la programacion mediante Fortnite Creative, UEFN y Verse.

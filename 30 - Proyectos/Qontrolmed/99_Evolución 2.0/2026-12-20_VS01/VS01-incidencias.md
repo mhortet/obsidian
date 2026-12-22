@@ -13,11 +13,11 @@ review_after:
 
 20/12/2026 · Resultado de la última repetición. Los fallos iniciales se conservan para explicar qué cambió y cómo se verificó.
 
-## VS01-01 · Identificación de las plantillas · Abierta
+## VS01-01 · Identificación de las plantillas · Cerrada
 
-**Paso 15.** Plantilla, listado y documento combinado Q02QF permiten reconocer la sala pero omiten el centro y el CECO. Una hoja separada de su lote puede quedar sin contexto. El responsable confirmó la impresión sin recortes. La falta de identificación persiste.
+**Primer intento.** Las tres modalidades omitían el centro y el CECO.
 
-**Repetición necesaria.** Incorporar nombre del centro y CECO en los tres formatos. Generar para dos centros con salas de nombres parecidos. Verificar identificación inequívoca, cinco puntos en el listado, textos largos, márgenes y copia impresa. Comparar con los tres originales Q02QF del paso 15 conservados en la muestra.
+[Cierre de VS01-01](VS01-paso15-repeticion.md). La cabecera identifica centro, CECO, sala y ubicación en cada hoja. Textos largos y paginación probados en desarrollo. Maxi confirmó las tres modalidades desde la web y la impresión sin recortes. La comparación adicional entre salas homónimas de dos centros queda como prueba futura.
 
 ## VS01-02 · Importación parcial ante conflicto · Resuelta en ensayo
 
@@ -41,4 +41,4 @@ review_after:
 
 [Índice de Qontrolmed V2](../00_Indice-Qontrolmed-V2.md) · Archivo de VS01 · 20/12/2026
 
-Fuente del proyecto en `docs/VS01-incidencias.md` · Git `b7ba9e3c653bd296df5fce18b8ce97c3420bea9c`.
+Fuente del proyecto en `docs/VS01-incidencias.md` · Git `0dbd43a7152261fc0b2f3689bdf04e30b41a4d41`.

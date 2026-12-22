@@ -239,3 +239,47 @@ Tipos recomendados: `bootstrap`, `ingest`, `query`, `lint`, `decision`, `mainten
 ## [2026-12-20] maintenance | Qontrolmed V2 · Próxima revisión
 
 - [Pendientes de Qontrolmed V2](../30 - Proyectos/Qontrolmed/99_Evolución 2.0/00_Indice-Qontrolmed-V2.md). Auditoría completa con filtros y CSV, gráfica de evolución por sala en Q03QF y plantilla de referencia pendiente de recibir. Sin cambios en la aplicación.
+
+## [2026-12-20] maintenance | Qontrolmed V2 · VS01-01 cerrada
+
+- [Cierre de VS01-01](../30 - Proyectos/Qontrolmed/99_Evolución 2.0/2026-12-20_VS01/VS01-paso15-repeticion.md). 35 correctos, 5 pendientes, 0 fallos y 0 bloqueados. Las cuatro incidencias se resolvieron en ensayo. Maxi confirmó las tres modalidades desde la web y la impresión sin recortes. Producción y recuperación integral pendientes. Git documental `0dbd43a7152261fc0b2f3689bdf04e30b41a4d41`. Se mantienen los originales en el repositorio.
+
+## [2026-12-20] maintenance | Qontrolmed V2 · Libro por CECO
+
+- [Mejora de CECO histórico](../30 - Proyectos/Qontrolmed/99_Evolución 2.0/2026-12-20_VS01/VS01-pendientes.md#Mejoras de versión). Q03QF por centro desplegado en ensayo. Queda para futuras versiones guardar el CECO junto al hospital en cada informe.
+
+## [2026-12-20] maintenance | Qontrolmed V2 · Q03QF
+
+- [Q03QF · Libro por CECO](../30 - Proyectos/Qontrolmed/99_Evolución 2.0/2026-12-20_VS01/VS01-Q03QF-cierre.md) · 20/12/2026. Cierre en ensayo. Maxi verificó las dos opciones de ubicación desde la web y confirmó la impresión sin recortes. CECO histórico pendiente para próximas versiones. Git `c8f3ee931fd0ca8f96510a652d3bd942ab9443a7`.
+
+## [2026-12-20] maintenance | Qontrolmed V2 · VS01
+
+- [Cierre de los pasos 01 y 06](../30 - Proyectos/Qontrolmed/99_Evolución 2.0/2026-12-20_VS01/VS01-referencia.md#pasos-01-y-06). Android confirmado y CECO duplicado rechazado sin alterar la muestra. 37 correctos, pendientes 16, 18 y 24. Git `089cd83ab488e1ef9909a7c387292c727f939605`.
+
+## [2026-12-20] maintenance | Qontrolmed V2 · VS01
+
+- [Cierre de los pasos 16 y 18](../30 - Proyectos/Qontrolmed/99_Evolución 2.0/2026-12-20_VS01/VS01-referencia.md#pasos-16-y-18). Tres perfiles simultáneos en Edge. Primera referencia verificada en modo de solo lectura y dos rechazos de edición. 39 correctos. Solo queda el paso 24 en Android. Git `adaecf1fa6778329561662d885ce14a5609afad8`.
+
+## [2026-12-20] maintenance | Cierre de VS01
+
+- [Servidor Maint Medical](../30 - Proyectos/Qontrolmed/99_Evolución 2.0/2026-12-20_VS01/VS01-servidor-Maint.md). 39 pasos correctos, ninguno fallido. Maxi trasladó la persistencia del paso 24 a Android. Se documentaron los accesos LAN, remoto y administrativo sin modificar el servidor. Git `e29b703593390d2baf0b710c7e26cae3abc56a25`.
+
+## [2026-12-20] maintenance | Qontrolmed V2 · S01
+
+- [S01 · Mantenimiento de Ubuntu](../30 - Proyectos/Qontrolmed/99_Evolución 2.0/2026-12-20_S01/S01-balance-2026-12-20.md) · 38 paquetes actualizados y arranque de servicios verificado tras intervención en consola. Pendiente definir recuperación tras cortes y destino de copias con Maint. Git `82acc1fda3e20b5eda98b25060562e90a0ceb3a7`.
+
+## [2026-12-21] maintenance | Qontrolmed V2 · S03 y S02
+
+S03 desplegado el 20/12 y verificado en LAN. Pendientes caducidad real y prueba mixta. S02 limitado a Qontrolmed, una copia diaria, tres en carpeta protegida y descarga manual por el superusuario con aviso al abrir. Rotación local probada, sin activación. Git 3e9cc2b y 8e985d0.
+
+## [2026-12-21] maintenance | Qontrolmed V2 · S02 instalado
+
+Primera copia de ensayo restaurada en Ubuntu y descarga real restaurada en Windows. Revisar la primera ejecución automática y la rotación al cuarto día. Git af05c78.
+
+## [2026-12-21] maintenance | Qontrolmed V2 y Servidor_MM
+
+[S04 · Validado en LAN](../30 - Proyectos/Qontrolmed/99_Evolución 2.0/2026-12-21_S04/S04-intercambio-MaintMedical.md) · [S07 · Mantenimiento](../30 - Proyectos/Qontrolmed/99_Evolución 2.0/2026-12-21_S07/S07-mantenimiento.md) · 21/12/2026. SFTPGo 2.8.0 operativo. MySQL caduca el 03/02/2027. Preparar recuperación de los 14 esquemas antes de actualizar. No se instalaron paquetes en S07. Git f778036.
+
+## [2026-12-21] maintenance | S07-02
+
+S07-02 · 21/12/2026 · Copia cifrada de 14 bases conservada en servidor y PC. Restauración aislada verificada con 121 tablas y 2275 filas. Pausa sin borrar ni actualizar. Pendientes cuentas y configuración del motor antes de intervenir. Git 43ddd72.

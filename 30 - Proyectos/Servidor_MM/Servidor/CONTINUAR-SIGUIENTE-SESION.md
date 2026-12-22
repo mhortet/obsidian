@@ -3,7 +3,7 @@ title: "Continuación srv-mm-01 — reanudación tras incidente de consola"
 type: register
 status: active
 created: 2026-11-01
-updated: 2026-11-21
+updated: 2026-12-21
 sources:
   - "00_seguimiento/estados/ESTADO-INCIDENTE-ARRANQUE-GRAFICA-RED-2026-11-12.md"
   - "03_operacion_y_runbooks/REANUDAR-TRAS-INCIDENTE-CONSOLA-2026-11-13.md"
@@ -18,6 +18,12 @@ review_after: 2026-11-14
 ---
 
 # Punto seguro de continuación
+
+## Estado vigente de ensayo · 21/12/2026
+
+[S04 · Validado en LAN](../../Qontrolmed/99_Evolución 2.0/2026-12-21_S04/S04-intercambio-MaintMedical.md) · [S07 · Mantenimiento](../../Qontrolmed/99_Evolución 2.0/2026-12-21_S07/S07-mantenimiento.md) · 21/12/2026. SFTPGo 2.8.0 operativo. MySQL caduca el 03/02/2027. S07-02 · 21/12/2026 · Copia cifrada de 14 bases conservada en servidor y PC. Restauración aislada verificada con 121 tablas y 2275 filas. Pausa sin borrar ni actualizar. Pendientes cuentas y configuración del motor antes de intervenir. Git 43ddd72.
+
+Este estado sustituye las referencias de noviembre al portal apagado. WebClient está activo solo en LAN con cuentas ficticias. Cloudflared sigue inactivo. Quedan pendientes reinicio de Ubuntu, usuarios de Maint y acceso remoto. S02 protege dos esquemas y excluye el intercambio documental. La prueba de S07 a 45 días detectó el certificado de MySQL. No se programaron avisos ni se actualizaron paquetes en S07.
 
 ## Preparación documental para el cliente — 21/11/2026
 

@@ -3,7 +3,7 @@ title: "srv-mm-01 — Documentación del servidor Ubuntu y guía de mantenimient
 type: project
 status: active
 created: 2026-11-05
-updated: 2026-11-21
+updated: 2026-12-21
 sources:
   - "D:/trabajo/Proyectos/maxgesth/docs/01_gobierno_y_decisiones/DECISION-ESPECIFICACIONES-OPERATIVAS-PILOTO-2026-11-16.md"
   - "00_seguimiento/estados/ESTADO-INSTALACION-2026-10-01.md"
@@ -22,7 +22,7 @@ review_after:
 
 # srv-mm-01 — Documentación del servidor Ubuntu y guía de mantenimiento
 
-**Versión:** 2.1 · **Fecha de corte:** 21 de noviembre de 2026 · **Zona horaria:** Europe/Madrid.
+**Versión:** 2.3 · **Fecha de corte:** 21 de diciembre de 2026 · **Zona horaria:** Europe/Madrid.
 **Estado:** memoria técnica interna consolidada; implantación en sede y aceptación del cliente pendientes.
 **Clasificación:** uso interno y personal de mantenimiento autorizado. Contiene información de infraestructura; distribuir de forma controlada.
 
@@ -40,6 +40,12 @@ La versión 2.1 prepara la entrega documental, corrige contradicciones internas
 y refleja el cierre de la fase portátil. La siguiente fase es sede y necesita
 un plan específico basado en el estado observado; esta revisión documental no
 autoriza cambios técnicos.
+
+## Estado vigente de ensayo · 21/12/2026
+
+[S04 · Validado en LAN](../../Qontrolmed/99_Evolución 2.0/2026-12-21_S04/S04-intercambio-MaintMedical.md) · [S07 · Mantenimiento](../../Qontrolmed/99_Evolución 2.0/2026-12-21_S07/S07-mantenimiento.md) · 21/12/2026. SFTPGo 2.8.0 operativo. MySQL caduca el 03/02/2027. S07-02 · 21/12/2026 · Copia cifrada de 14 bases conservada en servidor y PC. Restauración aislada verificada con 121 tablas y 2275 filas. Pausa sin borrar ni actualizar. Pendientes cuentas y configuración del motor antes de intervenir. Git 43ddd72.
+
+Este estado sustituye las referencias de noviembre al portal apagado. WebClient está activo solo en LAN con cuentas ficticias. Cloudflared sigue inactivo. Quedan pendientes reinicio de Ubuntu, usuarios de Maint y acceso remoto. S02 protege dos esquemas y excluye el intercambio documental. La prueba de S07 a 45 días detectó el certificado de MySQL. No se programaron avisos ni se actualizaron paquetes en S07.
 
 ## Índice
 
@@ -532,6 +538,8 @@ Actualizar siempre este archivo con la nueva información, sin generar otra guí
 
 | Versión | Fecha | Cambio | Evidencia / validación |
 | --- | --- | --- | --- |
+| 2.3 | 2026-12-21 | Restauración comprobada de las 14 bases. Pausa. | S07-02 · Git 43ddd72 |
+| 2.2 | 2026-12-21 | Validación de S04 en LAN e inventario S07. | Qontrolmed V2, Git f778036. |
 | 2.1 | 2026-11-21 | Separación entre memoria técnica y entrega al cliente; corrección del estado de MySQL/Qontrolmed; estructura de manuales, administración de usuarios, mantenimiento, incidencias e inventario; cierre documental de portátil y transición a sede. | Relevo coordinado del 21/11 y revisión documental; sin cambios en servidor o servicios. |
 | 2.0 | 2026-11-19 | Revalidación de solo lectura de SFTPGo, bindings efectivos, cuentas ficticias, TOTP, permisos, límites, ACL y protección del ensayo `restic`; cierre del bloque Servidor_MM de la fase equipo actual. | F19; sin cambios remotos ni repetición de pruebas funcionales. |
 | 1.9 | 2026-11-19 | Apertura y cierre de la fase equipo actual bajo la secuencia equipo actual, portátil y sede. | Plan y estado de revalidación SFTPGo; sin anticipar cambios de otras fases. |
